@@ -1,0 +1,24 @@
+{"id":"T-1A","group_id":"G-1","category":"요금","message":"지난달보다 요금이 많이 나왔어요."}
+{"id":"T-1B","group_id":"G-1","category":"요금","message":"이번 달 청구액이 지난달보다 큽니다."}
+{"id":"T-2A","group_id":"G-2","category":"배송","message":"주문한 상품이 도착하지 않았어요."}
+{"id":"T-2B","group_id":"G-2","category":"배송","message":"주문한 물건을 아직 받지 못했습니다."}
+{"id":"T-3A","group_id":"G-3","category":"계정","message":"비밀번호를 잊어버렸어요."}
+{"id":"T-3B","group_id":"G-3","category":"계정","message":"비밀번호가 기억나지 않습니다."}
+{"id":"T-4A","group_id":"G-4","category":"요금","message":"청구서에서 할인 항목이 보이지 않아요."}
+{"id":"T-4B","group_id":"G-4","category":"요금","message":"청구서에서 할인을 찾을 수 없습니다."}
+{"id":"T-5A","group_id":"G-5","category":"배송","message":"배송 조회가 어제부터 그대로예요."}
+{"id":"T-5B","group_id":"G-5","category":"배송","message":"배송 조회 상태가 어제와 같습니다."}
+{"id":"T-6A","group_id":"G-6","category":"계정","message":"재설정 메일이 오지 않아요."}
+{"id":"T-6B","group_id":"G-6","category":"계정","message":"비밀번호 재설정 이메일을 받지 못했습니다."}
+{"id":"T-7A","group_id":"G-7","category":"요금","message":"데이터 추가 요금 내역을 확인하고 싶어요."}
+{"id":"T-7B","group_id":"G-7","category":"요금","message":"데이터 초과 요금 내역을 보고 싶습니다."}
+{"id":"T-8A","group_id":"G-8","category":"배송","message":"배송 주소를 바꾸고 싶어요."}
+{"id":"T-8B","group_id":"G-8","category":"배송","message":"상품을 받을 주소를 변경하고 싶습니다."}
+{"id":"T-9A","group_id":"G-9","category":"계정","message":"비밀번호를 바꾼 뒤 로그인이 안 돼요."}
+{"id":"T-9B","group_id":"G-9","category":"계정","message":"암호를 변경한 뒤 로그인할 수 없습니다."}
+{"id":"BAD-EMPTY","group_id":"G-10","category":"요금","message":"   "}
+{"id":"BAD-LABEL","group_id":"G-11","category":"요굼","message":"추가 비용을 확인하고 싶어요."}
+{"id":"DUP-1","group_id":"G-1","category":"요금","message":"  지난달보다   요금이 많이 나왔어요. "}
+{"id":"CON-1","group_id":"G-12","category":"배송","message":"상태를 확인하고 싶어요."}
+{"id":"CON-2","group_id":"G-12","category":"계정","message":"상태를 확인하고 싶어요."}
+{"id":"BAD-MISSING","category":"배송","message":"배송 변경 문의입니다."}

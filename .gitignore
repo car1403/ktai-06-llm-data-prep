@@ -1,0 +1,9 @@
+/PLAN.md
+.venv/
+.env
+.env.*
+__pycache__/
+*.pyc
+outputs/
+
+!.env.example
