@@ -1,12 +1,10 @@
 # 06 · Python 실행 실습
 
-[전체 목차](../README.md) · [자료와 상황별 예시](../data/README.md) · [실행 준비](../SETUP.md)
+[본수업 실행](../README.md#바로-실행) · [자료와 상황별 예시](../data/README.md) · [실행 준비](../SETUP.md)
 
 명령은 06 최상위 터미널에서 실행합니다. Windows는 `python`, macOS는 `python3`를 사용합니다.
 
 ## 01 문의와 정답 읽기
-
-30분 실습입니다.
 
 ```powershell
 python -m lessons.read_questions
@@ -17,8 +15,6 @@ python -m lessons.read_questions
 코드의 `group_id`를 `G-4`와 `G-6`으로 바꿔 할인 누락과 재설정 메일 문의를 각각 실행합니다. 표현이 달라도 같은 상황인지 읽어 봅니다.
 
 ## 02 정리와 분류 검토
-
-60분 실습입니다.
 
 ```powershell
 python -m lessons.clean_questions
@@ -31,8 +27,6 @@ python -m lessons.clean_questions
 3. 원본 사본에서 오타 한 건을 수정해 보려면 검토 이유와 바꾼 분류를 메모하고 [my-app](../my-app/README.md)의 source로 사본을 선택합니다.
 
 ## 03 분할·저장·전달
-
-90분 실습입니다.
 
 ```powershell
 python -m lessons.split_and_export
